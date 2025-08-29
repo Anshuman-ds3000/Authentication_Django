@@ -1,0 +1,77 @@
+.container
+{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+.main
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    border-right: 0.5px solid grey;
+    border-bottom: 0.5px solid grey;
+    border-radius: 10px;
+    height: 400px;
+    width: 400px;
+    background: url('../icons/pic2.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    box-shadow: 5px 5px 15px rgb(0, 0, 0);
+}
+input
+{
+    height: 30px;
+    width: 300px;
+    background-color: #343435;
+    border: none;
+    border-radius: 5px;
+    color: aliceblue;
+    font-family:cursive;
+    font-size: 20px;
+}
+.main2
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    height: 400px;
+    width: 400px;
+    backdrop-filter: blur(5px);
+    border-radius: 10px;
+}
+#inp1
+{
+    height: 40px;
+    width: 80px;
+    cursor: pointer;
+    font-family: cursive;
+    color: azure;
+}
+body{
+    background: #141E30;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #243B55, #141E30);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #243B55, #141E30); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+}
+label, .head
+{
+    color: rgb(45, 46, 46);
+    font-family: cursive;
+}
+#inp1:hover
+{
+background-color: rgb(113, 117, 121);
+color: #809cb7;
+}
+a
+{
+    text-decoration: none;
+    color: azure;
+}

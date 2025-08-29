@@ -1,0 +1,79 @@
+.contain
+{
+ height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.container
+{
+display: flex;
+border:none;
+height: 500px;
+width: 400px;
+flex-direction: column;
+align-items: center;
+background: url('../icons/pic1.jpg');
+background-position:center;
+background-repeat: no-repeat;
+background-size: cover;
+border-radius: 10px;
+box-shadow: 5px 5px 15px rgb(0, 0, 0);
+}
+.main
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    height: 500px;
+    width: 400px;
+    backdrop-filter: blur(5px);
+    border-radius: 10px;
+}
+input
+{
+    height: 30px;
+    width: 300px;
+    background-color: #343435;
+    border: none;
+    border-radius: 5px;
+    color: aliceblue;
+    font-family:cursive;
+    font-size: 20px;
+}
+#submit1
+{
+    height: 40px;
+    width: 80px;
+    cursor: pointer;
+    font-family: cursive;
+    color: azure;
+}
+body
+{
+background: #141E30;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #243B55, #141E30);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #243B55, #141E30); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+}
+.head
+{
+    color: aliceblue;
+    font-family: cursive;
+}
+label
+{
+    color: aliceblue;
+    font-family: cursive;
+}
+#submit1:hover
+{
+background-color: rgb(113, 117, 121);
+color: #809cb7;
+}
+a
+{
+    color: rgb(216, 216, 216);
+    text-decoration: none;
+}

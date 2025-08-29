@@ -1,0 +1,49 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup</title>
+    <link rel="stylesheet" href="{%static 'style/signup.css'%}">
+</head>
+
+<body>
+    <div class="contain">
+        <div class="container">
+            <form action="" method="POST">
+                {%csrf_token%}
+                <div class="main">
+                    <div class="head">
+                        <h2>Signup</h2>
+                    </div>
+                    <div class="un">
+                        {{form.username.label_tag}}
+                        <div class="input1">
+                        {{form.username}}
+                        </div>
+                    </div>
+                    <div class="pw">
+                        {{form.password1.label_tag}}
+                        <div class="input2">
+                        {{form.password1}}
+                        </div>
+                    </div>
+                    <div class="pw2">
+                        {{form.password2.label_tag}}
+                        <div class="input3">
+                        {{form.password2}}
+                        </div>
+                    </div>
+                    <input type="submit" value="signup" id="submit1">
+            </form>
+            <div class="link1">
+                <a href="{%url 'login'%}">Login here.</a>
+            </div>
+        </div>
+    </div>
+    </div>
+</body>
+
+</html>
